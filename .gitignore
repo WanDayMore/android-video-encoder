@@ -1,0 +1,122 @@
+# ==========================================
+# Security: Secrets, Auth Tokens & Certificates
+# ==========================================
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12
+*.pem
+*.key
+*.crt
+*.cer
+*.der
+*.jks
+*.keystore
+keystore.properties
+signing.properties
+google-services.json
+trusted-devices.json
+paired-tokens.json
+desktop-identity.*
+*secrets*.json
+*credentials*.json
+
+# ==========================================
+# Privacy: Recordings, Raw Frames, Face Swap & Captures
+# ==========================================
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.webm
+*.h264
+*.h265
+*.hevc
+*.yuv
+*.nv12
+*.raw
+*.heic
+recordings/
+captures/
+snapshots/
+screenshots/
+faces/
+reference-faces/
+face-swap/
+
+# ==========================================
+# Privacy: Crash Dumps, Packet Captures & Diagnostic Logs
+# ==========================================
+*.dmp
+*.hdmp
+*.mdmp
+*.pcap
+*.pcapng
+*.har
+*.etl
+*.log
+logcat*.txt
+npm-debug.log*
+hs_err_pid*
+
+# ==========================================
+# Machine Learning / ONNX Models (Phase 5)
+# ==========================================
+*.onnx
+*.onnx.data
+*.onnx.download
+*.tflite
+*.pth
+*.safetensors
+models/
+
+# ==========================================
+# Android / Kotlin / Gradle (/android-app)
+# ==========================================
+local.properties
+android-app/.gradle/
+android-app/build/
+android-app/**/build/
+android-app/.idea/
+android-app/**/*.iml
+android-app/.cxx/
+android-app/.kotlin/
+*.apk
+*.aab
+*.dex
+
+# ==========================================
+# C# / .NET 8 / WPF (/desktop-app)
+# ==========================================
+desktop-app/bin/
+desktop-app/obj/
+desktop-app/**/bin/
+desktop-app/**/obj/
+desktop-app/.vs/
+desktop-app/**/*.user
+desktop-app/**/*.suo
+desktop-app/**/*.userosscache
+desktop-app/**/*.sln.docstates
+desktop-app/TestResults/
+desktop-app/**/TestResults/
+desktop-app/BenchmarkDotNet.Artifacts/
+
+# Bundled platform-tools / native binaries
+desktop-app/**/platform-tools/*.exe
+desktop-app/**/platform-tools/*.dll
+desktop-app/**/ffmpeg/*.dll
+
+# ==========================================
+# IDEs, Editors & OS Artifacts
+# ==========================================
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
